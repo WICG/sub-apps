@@ -128,11 +128,11 @@ The {{SubApps/add(install_paths)}} method steps are:
 
 1. [=list/iterate|For each=] |installPath| in {{SubApps/add(install_paths)/install_paths}}:
 
-    1. If |installPath| is not a [=valid relative path=] for |document|, [=reject=] |promise| with a "{{TypeError}}" {{DOMException}} and return |promise|.
+    1. If |installPath| is not a [=valid relative path=] for |document|, [=reject=] |promise| with a {{TypeError}} and return |promise|.
 
     1. Let |absoluteUrl| be the result of [=parse a url|parsing=] |installPath| with |document|'s [=document base URL=] as the base URL.
 
-    1. If |absoluteUrl| is failure, [=reject=] |promise| with a "{{TypeError}}" {{DOMException}} and return |promise|.
+    1. If |absoluteUrl| is failure, [=reject=] |promise| with a {{TypeError}} and return |promise|.
 
     1. Append |absoluteUrl| to |parsedUrls|.
 
@@ -218,11 +218,11 @@ The {{SubApps/remove(manifest_ids)}} method steps are:
 
 1. [=list/iterate|For each=] |manifestId| in {{SubApps/remove(manifest_ids)/manifest_ids}}:
 
-    1. If |manifestId| is not a [=valid relative path=] for |document|, [=reject=] |promise| with a "{{TypeError}}" {{DOMException}} and return |promise|.
+    1. If |manifestId| is not a [=valid relative path=] for |document|, [=reject=] |promise| with a {{TypeError}} and return |promise|.
 
     1. Let |parsedUrl| be the result of [=parse a url|parsing=] |manifestId| with |document|'s [=document base URL=] as the base URL.
 
-    1. If |parsedUrl| is failure, [=reject=] |promise| with a "{{TypeError}}" {{DOMException}} and return |promise|.
+    1. If |parsedUrl| is failure, [=reject=] |promise| with a {{TypeError}} and return |promise|.
 
     1. Append |parsedUrl| to |parsedManifestIds|.
 
